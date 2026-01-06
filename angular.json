@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "app-angular-material": {
+    "emp-component-interaction2": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -25,7 +25,8 @@
               }
             ],
             "styles": [
-              "src/styles.css"
+              "src/styles.css",
+              "node_modules/@angular/material/prebuilt-themes/indigo-pink.css"
             ]
           },
           "configurations": {
@@ -56,10 +57,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "app-angular-material:build:production"
+              "buildTarget": "emp-component-interaction2:build:production"
             },
             "development": {
-              "buildTarget": "app-angular-material:build:development"
+              "buildTarget": "emp-component-interaction2:build:development"
             }
           },
           "defaultConfiguration": "development"
